@@ -1,0 +1,22 @@
+RoseBeauty/
+│
+├── app.py
+├── shop.db
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    ├── style.css
+    └── script.js
+RoseBeauty/
+│
+├── index.html
+├── style.css
+├── script.js
+├── hh.html
+│
+├── product.html
+├── product.js
+│
+└── images/
