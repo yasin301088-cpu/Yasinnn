@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoseBeauty | فروشگاه زیبایی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Rose<span>Beauty</span></div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#products">محصولات</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس با ما</a>
+    </nav>
+
+    <a href="cart.html" class="cart-button">
+        🛒 سبد خرید <span id="cartCount">0</span>
+    </a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">ROSE BEAUTY COLLECTION</p>
+        <h1>زیبایی را<br>متفاوت تجربه کن!</h1>
+        <p>جدیدترین محصولات آرایشی و مراقبتی با انتخابی خاص برای تو.</p>
+        <a href="#products" class="main-button">مشاهده محصولات</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800"
+             alt="محصولات آرایشی">
+    </div>
+</section>
+
+<section class="features">
+    <div>🌸 کیفیت و تنوع محصولات</div>
+    <div>🚚 ارسال سفارش‌ها</div>
+    <div>💗 خرید آسان و سریع</div>
+</section>
+
+<section class="products-section" id="products">
+
+    <div class="section-title">
+        <p>OUR PRODUCTS</p>
+        <h2>محصولات فروشگاه</h2>
+    </div>
+
+    <div class="search-area">
+        <input type="text" id="searchInput"
+               placeholder="جستجوی محصول...">
+
+        <select id="categoryFilter">
+            <option value="all">همه دسته‌بندی‌ها</option>
+            <option value="صورت">آرایش صورت</option>
+            <option value="لب">آرایش لب</option>
+            <option value="چشم">آرایش چشم</option>
+            <option value="پوست">مراقبت پوست</option>
+        </select>
+
+        <select id="sortFilter">
+            <option value="default">مرتب‌سازی پیشنهادی</option>
+            <option value="low">ارزان‌ترین</option>
+            <option value="high">گران‌ترین</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+<section class="about" id="about">
+    <p>ABOUT US</p>
+    <h2>درباره RoseBeauty</h2>
+    <p>
+        رز بیوتی فروشگاهی برای معرفی و انتخاب محصولات آرایشی
+        و مراقبت از پوست است. هدف ما فراهم کردن تجربه‌ای
+        ساده و لذت‌بخش از خرید محصولات زیبایی است.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>با ما در ارتباط باش</h2>
+    <p>برای دریافت اطلاعات بیشتر درباره محصولات با ما تماس بگیر.</p>
+    <a href="mailto:info@example.com">ارسال ایمیل</a>
+</section>
+
+<footer>
+    <h2>RoseBeauty</h2>
+    <p>زیبایی، انتخاب توست 🌸</p>
+    <small>تمام حقوق این وب‌سایت محفوظ است.</small>
+</footer>
+
+<!-- سبد خرید قدیمی -->
+<div class="cart-overlay" id="cartOverlay">
+    <div class="cart-box">
+        <button class="close-cart" onclick="toggleCart()">×</button>
+        <h2>سبد خرید شما</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            جمع کل: <span id="totalPrice">0</span> تومان
+        </div>
+
+        <button class="checkout" onclick="checkout()">
+            ثبت سفارش
+        </button>
+    </div>
+</div>
+
+<!-- جزئیات محصول -->
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal()">×</button>
+        <img id="detailImage" src="" alt="">
+        <h2 id="detailName"></h2>
+        <p id="detailDescription"></p>
+        <h3 id="detailPrice"></h3>
+        <button id="detailAdd" class="main-button">
+            افزودن به سبد خرید
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

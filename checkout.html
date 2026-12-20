@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت سفارش | RoseBeauty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">RoseBeauty</div>
+    <a href="cart.html">بازگشت به سبد خرید</a>
+</header>
+
+<main class="checkout-page">
+    <h1>تکمیل سفارش</h1>
+
+    <section class="checkout-box">
+        <h2>اطلاعات خریدار</h2>
+
+        <form id="checkoutForm">
+            <label>نام و نام خانوادگی</label>
+            <input type="text" id="customerName" placeholder="نام آزمایشی" required>
+
+            <label>شماره تماس آزمایشی</label>
+            <input type="tel" id="customerPhone" placeholder="شماره تستی" required>
+
+            <label>آدرس آزمایشی</label>
+            <textarea id="customerAddress" placeholder="آدرس نمونه" required></textarea>
+
+            <label>توضیحات سفارش</label>
+            <textarea id="customerNote" placeholder="توضیحات دلخواه"></textarea>
+
+            <button type="submit">ثبت سفارش نمایشی</button>
+        </form>
+    </section>
+
+    <section class="checkout-box">
+        <h2>خلاصه سفارش</h2>
+        <div id="checkoutItems"></div>
+        <h3 id="checkoutTotal">مجموع: ۰ تومان</h3>
+    </section>
+
+    <div id="checkoutMessage"></div>
+</main>
+
+<script src="checkout.js"></script>
+</body>
+</html>
